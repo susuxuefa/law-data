@@ -82,6 +82,12 @@ https://susujuris.cn/data.html.
 - `v2026.11`（2026-10-23）：补 9 条缺失字段；新增 `data/shifashi-amended.json`。
 - `v2026.10`（2026-10-21）：首次发布，司法解释 259 条、指导性案例 279 条。
 
+## 适合谁
+
+- **写论文、做实证的朋友**：CSV 直接进 Stata / R / pandas，效力状态与年份字段齐全，省去自己核状态的时间；
+- **做检索或 RAG 的开发者**：JSON 当目录层，正文回官方链接，避免把过期条文喂进模型；
+- **写文书、办案的人**：想知道「这条还有效吗」「旧版怎么写」，查 status 与 shifashi-amended.json 一目了然。
+
 ## 参与
 
 发现错漏、状态过期、官方链接失效，欢迎开 issue 或直接 PR，见 [CONTRIBUTING.md](CONTRIBUTING.md)。报错只需要说清**哪一条**和**依据链接**，不用先成为贡献者才能提问。
@@ -95,4 +101,15 @@ https://susujuris.cn/data.html.
 
 - [Just Laws](https://github.com/ImCa0/just-laws)：开源中国法律文库，法律原文清晰可读；
 - [Laws](https://github.com/LawRefBook/Laws)：按法典结构整理的法律文本；
-- [苏酥学法](https://susujuris.cn/)：法经济学笔记、概念库与站内检索（1059 个页面，纯静态）。
+- [苏酥学法](https://susujuris.cn/)：法经济学笔记、概念库与站内检索（1882 个页面，纯静态）。
+
+## 引用
+
+若在论文、报告或产品里用到这份数据，按 CITATION.cff 引用：
+
+苏酥. 中国司法解释与指导性案例数据（v2026.12）[DB/OL]. 苏酥学法, 2026-12-06.
+https://susujuris.cn/data.html.
+
+---
+
+如果这份数据帮你省了核效力状态的时间，点个 star 或转给需要的人——这类基础数据没人整理，大家就只能各查一遍。
