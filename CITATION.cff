@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: 中国司法解释与指导性案例数据（Chinese Judicial Interpretations and Guiding Cases）
+version: v2026.12
+date-released: 2026-12-06
+url: https://susujuris.cn/data.html
+repository-code: https://github.com/susuxuefa/law-data
+license: CC-BY-4.0
+authors:
+  - name: 苏酥学法
+    website: https://susujuris.cn
+references:
+  - type: dataset
+    title: 中国司法解释与指导性案例数据
+    url: https://susujuris.cn/data.html
+  - type: website
+    title: 苏酥学法
+    url: https://susujuris.cn
