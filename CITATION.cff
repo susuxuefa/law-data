@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 title: 中国司法解释与指导性案例数据（Chinese Judicial Interpretations and Guiding Cases）
 version: v2026.12
-date-released: 2026-12-06
+date-released: 2026-11-09
 url: https://susujuris.cn/data.html
 repository-code: https://github.com/susuxuefa/law-data
 license: CC-BY-4.0
