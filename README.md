@@ -107,7 +107,7 @@ https://susujuris.cn/data.html.
 
 若在论文、报告或产品里用到这份数据，按 CITATION.cff 引用：
 
-苏酥. 中国司法解释与指导性案例数据（v2026.12）[DB/OL]. 苏酥学法, 2026-12-06.
+苏酥. 中国司法解释与指导性案例数据（v2026.12）[DB/OL]. 苏酥学法, 2026-11-09.
 https://susujuris.cn/data.html.
 
 ---
