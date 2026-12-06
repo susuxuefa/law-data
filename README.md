@@ -7,6 +7,8 @@
   <a href="https://github.com/susuxuefa/law-data/releases"><img alt="版本" src="https://img.shields.io/badge/version-v2026.12-c8923f?style=flat-square"></a>
   <img alt="司法解释" src="https://img.shields.io/badge/%E5%8F%B8%E6%B3%95%E8%A7%A3%E9%87%8A-347-2f6f5e?style=flat-square">
   <img alt="指导性案例" src="https://img.shields.io/badge/%E6%8C%87%E5%AF%BC%E6%80%A7%E6%A1%88%E4%BE%8B-279-2f6f5e?style=flat-square">
+  <img alt="诉讼文书样式" src="https://img.shields.io/badge/%E8%AF%89%E8%AE%BC%E6%96%87%E4%B9%A6%E6%A0%B7%E5%BC%8F-672-32689f?style=flat-square">
+  <img alt="合同示范文本" src="https://img.shields.io/badge/%E5%90%88%E5%90%8C%E7%A4%BA%E8%8C%83%E6%96%87%E6%9C%AC-602-32689f?style=flat-square">
   <a href="https://orcid.org/0009-0005-3241-7366"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0005--3241--7366-a6ce39?style=flat-square"></a>
   <a href="LICENSE"><img alt="许可" src="https://img.shields.io/badge/license-CC%20BY%204.0-8a8f98?style=flat-square"></a>
 </p>
@@ -48,6 +50,21 @@
 - 司法解释：`n / slug / title / type / fsNo / pubDate / impl / status / organ / url`（Markdown 头另有 `passed` 通过日期与 `checked` 核对日期）
 - 指导性案例：`n / title / plain / cause / year / pub / url / kw / laws`（Markdown 头另有 `status` 与 `checked`）
 - `status` 取值：司法解释 `现行有效` / `已被修改`；指导性案例 `参照适用` / `不再参照`
+
+## 配套的文书与合同库（本站整理，未随仓库分发）
+
+这个库放的是**文本数据**（司法解释与案例）。另外几类常用文书在苏酥学法站上做成了可检索、可填写的网页版，原件均来自官方发布：
+
+| 内容 | 数量 | 来源 | 入口 |
+|---|---|---|---|
+| 人民法院诉讼文书样式 | 672 份 | 最高人民法院官网「诉讼文书样式」栏目 | <https://susujuris.cn/ws.html> |
+| 合同示范文本库 | 602 份 | 国家市场监督管理总局合同示范文本库 | <https://susujuris.cn/htsfwb.html> |
+| 起诉状／答辩状示范文本 | 67 份 | 最高人民法院、司法部、全国律协（法〔2025〕82 号） | <https://susujuris.cn/form.html> |
+| 行政复议文书 | 10 份 | 司法部全国行政复议服务平台 | <https://susujuris.cn/fuyi.html> |
+| 人民调解文书 | 11 份 | 司法部（司发通〔2010〕239 号） | <https://susujuris.cn/tj.html> |
+| 法律援助文书格式 | 32 份 | 司法部 | <https://susujuris.cn/fly.html> |
+
+文书页都做成**空白样式 + 在线填写 + 下载 Word／Markdown + A4 打印**，填写内容只留在使用者自己的浏览器里，不上传。其中 9 份合同的原件是扫描件，正文由 OCR 转录并在页面顶部标注，条款以官方 PDF 为准。
 
 ## 怎么用
 
