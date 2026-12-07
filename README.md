@@ -59,11 +59,18 @@
 |---|---|---|---|
 | 人民法院诉讼文书样式 | 672 份 | 最高人民法院官网「诉讼文书样式」栏目 | <https://susujuris.cn/ws.html> |
 | 合同示范文本库 | 602 份 | 国家市场监督管理总局合同示范文本库 | <https://susujuris.cn/htsfwb.html> |
+| 司法解释与批复 | 347 份 | 最高人民法院官网发布 | <https://susujuris.cn/documents.html> |
+| 最高法指导性案例 | 279 篇 | 最高人民法院官网 | <https://susujuris.cn/documents.html> |
+| 最高检指导性案例 | 261 篇 | 最高人民检察院官网 | <https://susujuris.cn/documents.html> |
 | 起诉状／答辩状示范文本 | 67 份 | 最高人民法院、司法部、全国律协（法〔2025〕82 号） | <https://susujuris.cn/form.html> |
-| 行政复议文书 | 10 份 | 司法部全国行政复议服务平台 | <https://susujuris.cn/fuyi.html> |
-| 人民调解文书 | 11 份 | 司法部（司发通〔2010〕239 号） | <https://susujuris.cn/tj.html> |
+| 法答网精选答问 | 39 篇 | 人民法院报「法答网精选答问」专栏 | <https://susujuris.cn/documents.html> |
 | 法律援助文书格式 | 32 份 | 司法部 | <https://susujuris.cn/fly.html> |
+| 实务文书（律师函、仲裁、赔偿、信访等） | 18 份 | 依公开范本整理 | <https://susujuris.cn/documents.html> |
+| 人民调解文书 | 11 份 | 司法部（司发通〔2010〕239 号） | <https://susujuris.cn/tj.html> |
+| 行政复议文书 | 10 份 | 司法部全国行政复议服务平台 | <https://susujuris.cn/fuyi.html> |
+| 政府信息公开申请表 | 2 份 | 依《政府信息公开条例》整理的通用范本 | <https://susujuris.cn/gkxx.html> |
 
+合计约 2,340 份文书，另有 109 篇概念释义页（<https://susujuris.cn/concepts.html>）。
 文书页都做成**空白样式 + 在线填写 + 下载 Word／Markdown + A4 打印**，填写内容只留在使用者自己的浏览器里，不上传。其中 9 份合同的原件是扫描件，正文由 OCR 转录并在页面顶部标注，条款以官方 PDF 为准。
 
 ## 怎么用
